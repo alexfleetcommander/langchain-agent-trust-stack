@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "langchain-agent-trust-stack"
+version = "0.1.0"
+description = "LangChain and CrewAI tools for the Agent Trust Stack — cryptographic provenance logging (CoC) and decentralized reputation scoring (ARP) for autonomous AI agents."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+authors = [
+    { name = "AB Support Research Team", email = "alex@vibeagentmaking.com" },
+]
+keywords = [
+    "langchain", "crewai", "agent", "trust", "provenance",
+    "reputation", "chain-of-consciousness", "rating-protocol",
+    "autonomous-agents", "AI", "tools",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "langchain-core>=0.2.0",
+    "pydantic>=2.0",
+]
+
+[project.urls]
+Homepage = "https://vibeagentmaking.com"
+Repository = "https://github.com/alexfleetcommander/langchain-agent-trust-stack"
+Documentation = "https://github.com/alexfleetcommander/langchain-agent-trust-stack#readme"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/langchain_agent_trust_stack"]
